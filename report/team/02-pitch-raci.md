@@ -22,11 +22,11 @@ R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thôn
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| Xây dựng bộ dữ liệu kiểm thử & tinh chỉnh prompt trích việc từ ảnh/note | AI / Prompt Lead (Mai) | PM / Product Lead (Đạt) | UX / Ops Lead (Tấn) | Cố vấn sản phẩm |
-| Thiết kế luồng Inbox 20:00, chip chọn giờ nhanh và nút báo lỗi | UX / Ops Lead (Tấn) | PM / Product Lead (Đạt) | AI / Prompt Lead (Mai) | Nhóm người dùng thử nghiệm |
-| Rà soát ẩn danh dữ liệu ảnh chụp & dán nhãn AI theo Luật AI | AI / Prompt Lead (Mai), PM (Đạt) | PM / Product Lead (Đạt) | Phụ trách Bảo mật & Tuân thủ | Cố vấn sản phẩm |
-| Vận hành pilot 30 ngày & tổng hợp tỷ lệ duyệt / sửa lỗi hằng tuần | UX / Ops Lead (Tấn) | PM / Product Lead (Đạt) | AI / Prompt Lead (Mai) | Cố vấn sản phẩm, Đội Vận hành |
-| **Tạm dừng hệ thống** (khi tỷ lệ trích sai hạn > 20% hoặc có sự cố lộ dữ liệu) | AI / Prompt Lead (Mai), UX / Ops (Tấn) | PM / Product Lead (Đạt) | Phụ trách Bảo mật & Tuân thủ | Cố vấn sản phẩm, Người dùng pilot |
-| **Xin quyết định dùng chính thức** (mở rộng sau pilot 30 ngày) | PM / Product Lead (Đạt) | Cố vấn / Nhà tài trợ sản phẩm *(xác nhận quyền)* | Phụ trách Bảo mật, Kỹ sư API đối tác | Toàn đội dự án, Người dùng pilot |
+| Xây dựng bộ dữ liệu kiểm thử & tinh chỉnh prompt trích việc từ ảnh/note | AI / Prompt Lead (Mai) | PM / Ops Lead (Đạt) | Người dùng thử nghiệm | Cố vấn sản phẩm |
+| Thiết kế luồng Inbox 20:00, chip chọn giờ nhanh và nút báo lỗi | PM / Ops Lead (Đạt) | PM / Ops Lead (Đạt) | AI / Prompt Lead (Mai) | Nhóm người dùng thử nghiệm |
+| Rà soát ẩn danh dữ liệu ảnh chụp & dán nhãn AI theo Luật AI | AI / Prompt Lead (Mai), PM (Đạt) | PM / Ops Lead (Đạt) | Phụ trách Bảo mật & Tuân thủ | Cố vấn sản phẩm |
+| Vận hành pilot 30 ngày & tổng hợp tỷ lệ duyệt / sửa lỗi hằng tuần | PM / Ops Lead (Đạt) | PM / Ops Lead (Đạt) | AI / Prompt Lead (Mai) | Cố vấn sản phẩm, Đội Vận hành |
+| **Tạm dừng hệ thống** (khi tỷ lệ trích sai hạn > 20% hoặc có sự cố lộ dữ liệu) | AI / Prompt Lead (Mai), PM (Đạt) | PM / Ops Lead (Đạt) | Phụ trách Bảo mật & Tuân thủ | Cố vấn sản phẩm, Người dùng pilot |
+| **Xin quyết định dùng chính thức** (mở rộng sau pilot 30 ngày) | PM / Ops Lead (Đạt) | Cố vấn / Nhà tài trợ sản phẩm *(xác nhận quyền)* | Phụ trách Bảo mật, Kỹ sư API đối tác | Toàn đội dự án, Người dùng pilot |
 
 Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
